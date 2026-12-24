@@ -1,6 +1,6 @@
 # Website Samples
 
-14 website demo samples by **Md. Shohanuzzaman**. Live samples are hosted from the main portfolio: https://shohanuzzaman-omi.github.io/portfolio/
+15 website demo samples by **Md. Shohanuzzaman**. Live samples are hosted from the main portfolio: https://shohanuzzaman-omi.github.io/portfolio/
 
 | Category | Live demo | Repository |
 |---|---|---|
@@ -18,5 +18,7 @@
 | Dental | https://shohanuzzaman-omi.github.io/portfolio/dental.html | https://github.com/Shohanuzzaman-Omi/dental-website-sample |
 | Bakery | https://shohanuzzaman-omi.github.io/portfolio/bakery.html | https://github.com/Shohanuzzaman-Omi/bakery-website-sample |
 | Interior | https://shohanuzzaman-omi.github.io/portfolio/interior.html | https://github.com/Shohanuzzaman-Omi/interior-website-sample |
+
+| Zaman Agro | https://shohanuzzaman-omi.github.io/portfolio/zaman-agro.html | https://github.com/Shohanuzzaman-Omi/portfolio |
 
 Source for these pages: https://github.com/Shohanuzzaman-Omi/portfolio
